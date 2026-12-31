@@ -4,10 +4,17 @@ Aplicativos prontos para baixar. Depois de instalados, eles se atualizam sozinho
 
 | Aplicativo | Para | Versão | Baixar |
 |---|---|---|---|
+| **Doug Cam**<br>Câmera com retrato, modo PRO, vídeo e efeitos | Android | 10.18 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/apps-2026-12-31-b/DougCam-10.18.apk) (107 MB) |
+| **Doug Play**<br>Vídeos, músicas, TV e arquivos | Android | 2.22.0 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/apps-2026-12-31-b/DougPlay-2.22.0.apk) (20 MB) |
+| **Doug Play para outros celulares**<br>Use esta se o Play Protect bloquear a outra | Android | 2.22.0 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/apps-2026-12-31-b/DougPlay-2.22.0-outros-celulares.apk) (20 MB) |
 | **Doug Chess**<br>Xadrez contra o celular ou online | Android | 1.5 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/apps-2026-12-31/DougChess-1.5.apk) (1 MB) |
 | **Doug Money**<br>Receitas, despesas e investimentos | Android | 1.4 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/apps-2026-12-31/DougMoney-1.4.apk) (1 MB) |
 | **Doug Net Diag**<br>Diagnóstico de rede | Android | 1.4 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/apps-2026-12-31/DougNetDiag-1.4.apk) (1 MB) |
 | **Doug Travel**<br>Passagens e hospedagens | Android | 1.1 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/apps-2026-12-31/DougTravel-1.1.apk) (1 MB) |
+| **Doug Backup**<br>Backup para nuvem e discos | Windows | 1.7 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/apps-2026-12-31-b/DougBackup-1.7.zip) (52 MB) |
+| **Doug CrossHair**<br>Mira personalizada e treino | Windows | 1.3.0 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/apps-2026-12-31-b/DougCrossHair.exe) (8 MB) |
+| **Doug IP**<br>IP externo do computador | Windows | 1.1.0 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/apps-2026-12-31-b/DougIP.exe) (8 MB) |
+| **Doug Hunter**<br>Baixa fotos e vídeos de páginas | Chrome | 1.20.0 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/apps-2026-12-31-b/Doug-Hunter-1.20.0.zip) (1 MB) |
 | **Doug Remote**<br>Acesso remoto | Android e Windows | | [Celular](https://github.com/kdouglasrochab/doug-remote-celular/releases/latest) · [Windows](https://github.com/kdouglasrochab/doug-remote-atualizacoes/releases/latest) |
 
 Suporte: kdouglasgomes@gmail.com
