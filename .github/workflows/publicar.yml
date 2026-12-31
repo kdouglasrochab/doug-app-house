@@ -1,0 +1,33 @@
+name: Publicar
+run-name: ${{ github.event.head_commit.message }}
+on:
+  push:
+    branches: [main]
+    paths: ['fila/*.json']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  conferir:
+    name: Conferir os arquivos
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/publicar.py conferir
+        env:
+          GH_TOKEN: ${{ github.token }}
+  publicar:
+    name: Publicar (precisa da aprovação do Douglas)
+    needs: conferir
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: publicar
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/publicar.py publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
