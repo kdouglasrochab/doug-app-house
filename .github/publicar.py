@@ -75,9 +75,17 @@ def conferir(p,dest):
         v=publicado(i)
         if v and v['vc']>=m['vc']: falha(f"{i}: já está publicada a {v['versao']}; esta é a {m['versao']}")
         assinatura(i,m)
-    for n in [x for x in arq if re.fullmatch(r'atualizacao[a-z-]*\.json',x)]:   # Doug Remote: o aviso vai dentro da própria Release
-        m=json.loads((dest/n).read_text('utf-8')); a=arq.get(urllib.parse.unquote(m['url'].removeprefix(pre)))
-        if not a or (a['sha256'],a['tamanho'])!=(m['sha256'],m['tamanho']): falha(f'{n}: não corresponde aos arquivos deste pedido')
+    # Doug Remote: os aplicativos leem o aviso de dentro da Release mais recente; sem ele, ou com versão menor, ninguém mais atualizaria
+    obr={'doug-remote-atualizacoes':'atualizacao.json','doug-remote-celular':'atualizacao-celular.json'}.get(REPO.split('/')[1])
+    if obr:
+        if obr not in arq: falha(f'falta o {obr}: sem ele os aplicativos instalados deixam de achar atualização')
+        m=json.loads((dest/obr).read_text('utf-8')); a=arq.get(urllib.parse.unquote(m['url'].removeprefix(pre)))
+        if not a or (a['sha256'],a['tamanho'])!=(m['sha256'],m['tamanho']): falha(f'{obr}: não corresponde aos arquivos deste pedido')
+        if p['tag']!='v'+m['versao']: falha(f"a tag {p['tag']} não bate com a versão {m['versao']}")
+        r=run('gh','release','view','--repo',REPO,'--json','tagName',ok=True); num=lambda t:tuple(int(x) for x in re.findall(r'\d+',t))
+        if r.returncode: falha('não consegui ver qual é a versão publicada hoje')
+        atual=json.loads(r.stdout)['tagName']
+        if num(p['tag'])<=num(atual): falha(f"a publicada hoje é a {atual}; esta é a {p['tag']}")
 def mostrar(p):
     t=f"# {p['titulo']}\n\n{p['texto']}\n\n| Arquivo | Tamanho |\n|---|---|\n"
     t+=''.join(f"| {a['nome']} | {a['tamanho']/1048576:.1f} MB |\n" for a in p['arquivos'])
@@ -120,12 +128,12 @@ def publicar(p,dest):
             if v and v['vc']>=m['vc']: print(f'::warning::{i}: uma versão igual ou mais nova já foi avisada'); continue
             (RAIZ/'apps').mkdir(exist_ok=True); (RAIZ/'apps'/f'{i}.json').write_text(json.dumps(m,ensure_ascii=False,indent=1)+'\n','utf-8')
         if p.get('avisos') and p.get('nomes'): leiame(p['nomes'])
-        git('rm','-q','--ignore-unmatch',f"fila/{p['tag']}.json"); git('add','-A','--','README.md',*(['apps'] if (RAIZ/'apps').exists() else []))
+        git('rm','-q','--ignore-unmatch',f"fila/{p['tag']}.json"); git('add','-A','--',*[x for x in ('README.md','apps') if (RAIZ/x).exists()])
         git('commit','-q','-m',f"Publicado: {p['titulo']}")
         if git('push','-q','origin','main',ok=True).returncode==0: break
     else: falha('a Release foi criada, mas não consegui avisar os apps. Avise o Claude para ele enviar só o aviso.')
     git('push','-q','origin','--delete',p['ramo'],ok=True)   # os pedaços não servem mais
-    resumo(f"# {p['titulo']}: publicado\n\n[Abrir a Release](https://github.com/{REPO}/releases/tag/{p['tag']}). Os apps instalados se atualizam em até 6 horas.\n")
+    resumo(f"# {p['titulo']}: publicado\n\n[Abrir a Release](https://github.com/{REPO}/releases/tag/{p['tag']}). Os aplicativos instalados se atualizam em até 6 horas.\n")
 if __name__=='__main__':
     p=pedido()
     with tempfile.TemporaryDirectory() as d:
