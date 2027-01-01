@@ -1,0 +1,100 @@
+{
+ "tag": "crosshair-1.3.1",
+ "titulo": "Doug CrossHair 1.3.1",
+ "texto": "Mira no centro exato e logo nítido",
+ "repo": "kdouglasrochab/doug-app-house",
+ "ramo": "fila/crosshair-1.3.1",
+ "commit": "b22999508d2553cf7bb18b28a7f3b1e7f6a9cd44",
+ "arquivos": [
+  {
+   "nome": "DougCrossHair.exe",
+   "tamanho": 8467456,
+   "sha256": "bc5e9866c02e85735885092f76d2efc91744095f61ef24525dd4f9c1af3fd682",
+   "partes": 1
+  }
+ ],
+ "avisos": {
+  "crosshair": {
+   "versao": "1.3.1",
+   "vc": 10301,
+   "data": "2027-01-01",
+   "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/crosshair-1.3.1/DougCrossHair.exe",
+   "sha256": "bc5e9866c02e85735885092f76d2efc91744095f61ef24525dd4f9c1af3fd682",
+   "tamanho": 8467456,
+   "novidades": "Mira no centro exato da tela e logo nítido, igual ao dos outros aplicativos.",
+   "assinatura": "jbJb3xnQ22VYRO/5CUPLqexzmDwE2GI2s++Sh99lLPjZ1KNvP6XiBBdKiRU+F9wZiM2tpykuztxinG+BbxQhCg=="
+  }
+ },
+ "nomes": {
+  "cam": [
+   "Doug Cam",
+   "Android",
+   "Câmera com retrato, modo PRO, vídeo e efeitos"
+  ],
+  "play": [
+   "Doug Play",
+   "Android",
+   "Vídeos, músicas, TV e arquivos"
+  ],
+  "play-lite": [
+   "Doug Play para outros celulares",
+   "Android",
+   "Use esta se o Play Protect bloquear a outra"
+  ],
+  "chess": [
+   "Doug Chess",
+   "Android",
+   "Xadrez contra o celular ou online"
+  ],
+  "money": [
+   "Doug Money",
+   "Android",
+   "Receitas, despesas e investimentos"
+  ],
+  "netdiag": [
+   "Doug Net Diag",
+   "Android",
+   "Diagnóstico de rede"
+  ],
+  "travel": [
+   "Doug Travel",
+   "Android",
+   "Passagens e hospedagens"
+  ],
+  "backup": [
+   "Doug Backup",
+   "Windows",
+   "Backup para nuvem e discos"
+  ],
+  "crosshair": [
+   "Doug CrossHair",
+   "Windows",
+   "Mira personalizada e treino"
+  ],
+  "ip": [
+   "Doug IP",
+   "Windows",
+   "IP externo do computador"
+  ],
+  "hunter": [
+   "Doug Hunter",
+   "Chrome",
+   "Baixa fotos e vídeos de páginas"
+  ],
+  "remote": [
+   "Doug Remote",
+   "Android",
+   "Acesso remoto a computadores pelo celular"
+  ],
+  "remote-pc": [
+   "Doug Remote",
+   "Windows",
+   "Acesso remoto e suporte"
+  ],
+  "remote-controle": [
+   "Doug Remote Controle",
+   "Android",
+   "Complemento, só para celulares que vão ser controlados"
+  ]
+ }
+}
