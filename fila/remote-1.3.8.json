@@ -1,0 +1,106 @@
+{
+ "tag": "remote-1.3.8",
+ "titulo": "Doug Remote 1.3.8",
+ "texto": "Ícone nítido perto do relógio",
+ "repo": "kdouglasrochab/doug-app-house",
+ "ramo": "fila/remote-1.3.8",
+ "commit": "cb21452e550d7713e4048589dcf38686503ac5fc",
+ "arquivos": [
+  {
+   "nome": "DougRemote-Setup-1.3.8.exe",
+   "tamanho": 119382159,
+   "sha256": "c0e2117ec0df875fb9a0e0eb7e59327ec6a738dfb144383e11c5bbbee9d0b78d",
+   "partes": 3
+  },
+  {
+   "nome": "DougRemote-Suporte-1.3.8.exe",
+   "tamanho": 119001743,
+   "sha256": "ec60a9e352332b308e81c24308a53c09c17455bd32fa4883c10a45e25649c173",
+   "partes": 3
+  }
+ ],
+ "avisos": {
+  "remote-pc": {
+   "versao": "1.3.8",
+   "vc": 10308,
+   "data": "2027-01-01",
+   "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/remote-1.3.8/DougRemote-Setup-1.3.8.exe",
+   "sha256": "c0e2117ec0df875fb9a0e0eb7e59327ec6a738dfb144383e11c5bbbee9d0b78d",
+   "tamanho": 119382159,
+   "novidades": "Ícone nítido perto do relógio, igual ao dos outros aplicativos. Nada mudou no uso.",
+   "assinatura": "SyF5OZJaoFIUZmArij6axchSMNqOiZQEcKPEHbB6ZHE5DABx0ELaT7uBzsYJUwTQlTVA5SXp3cyNbN03f4MnAw=="
+  }
+ },
+ "nomes": {
+  "cam": [
+   "Doug Cam",
+   "Android",
+   "Câmera com retrato, modo PRO, vídeo e efeitos"
+  ],
+  "play": [
+   "Doug Play",
+   "Android",
+   "Vídeos, músicas, TV e arquivos"
+  ],
+  "play-lite": [
+   "Doug Play para outros celulares",
+   "Android",
+   "Use esta se o Play Protect bloquear a outra"
+  ],
+  "chess": [
+   "Doug Chess",
+   "Android",
+   "Xadrez contra o celular ou online"
+  ],
+  "money": [
+   "Doug Money",
+   "Android",
+   "Receitas, despesas e investimentos"
+  ],
+  "netdiag": [
+   "Doug Net Diag",
+   "Android",
+   "Diagnóstico de rede"
+  ],
+  "travel": [
+   "Doug Travel",
+   "Android",
+   "Passagens e hospedagens"
+  ],
+  "backup": [
+   "Doug Backup",
+   "Windows",
+   "Backup para nuvem e discos"
+  ],
+  "crosshair": [
+   "Doug CrossHair",
+   "Windows",
+   "Mira personalizada e treino"
+  ],
+  "ip": [
+   "Doug IP",
+   "Windows",
+   "IP externo do computador"
+  ],
+  "hunter": [
+   "Doug Hunter",
+   "Chrome",
+   "Baixa fotos e vídeos de páginas"
+  ],
+  "remote": [
+   "Doug Remote",
+   "Android",
+   "Acesso remoto a computadores pelo celular"
+  ],
+  "remote-pc": [
+   "Doug Remote",
+   "Windows",
+   "Acesso remoto e suporte"
+  ],
+  "remote-controle": [
+   "Doug Remote Controle",
+   "Android",
+   "Complemento, só para celulares que vão ser controlados"
+  ]
+ }
+}
