@@ -1,10 +1,10 @@
 {
- "versao": "1.0.10",
- "vc": 10010,
+ "versao": "1.0.11",
+ "vc": 10011,
  "data": "2027-01-01",
- "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/remote-1.3.7/DougRemote-Celular-1.0.10.apk",
- "sha256": "c402398c8b7fc7912d5c530adf782457e11151da1a84bbb9088af74786916e0b",
+ "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/remote-celular-1.0.11/DougRemote-Celular-1.0.11.apk",
+ "sha256": "038dc41de188212aa07c53e90f195d0a482f2e8b1accbe0640a8d5903b7906a2",
  "tamanho": 165338,
- "novidades": "O Doug Remote agora se atualiza pelo mesmo lugar dos outros aplicativos da casa. Nada mudou no uso.",
- "assinatura": "BynM/ie5k0FzhY4j3r0ybXQCsZXHVQfWTTrA2LkbkScZt8gZKsMY2kg9wFKv/kGaErEvVtQG9CfmHDj77/8rifu0QyPzCSjXLvmJP69fdV45aYOlxS6FIgs2WsLC0b2ghOjJlktbNJSzQh/8kvP2QCVf9QGEbDc3hKKJ0oMeTycnkWhhfKQjTf3nVUhZK9O5yUnKMs4yl8cXarGEe46ZswwF4liM8ECUQxe1Uj7xFMYnG57gWYsldzBzhXe6sAjhRImuLByQp1z0WpLAr1i5/dVhl7plWQXRvDABO2KzJDqQ/3n7jhwkbeM9tZNaqya1RKwF4gknrLEwDPFI4kt8BTcdJLuR5AQnjeHx/2fUNdDioy/adgQXUda6cPAFZGuu/7Kga/xlPchYwrYWGkE9JiBvHXNLm5ZzT2BP+axQ+SltpbfxDxtoFSbOw8whcf/J78nNlVK9Jg2xYPNvpidqIU+9BwbgH/OmlDORmp2lEhtgOWAjVGCslJotytdG30v6"
+ "novidades": "Teste da atualização: aparece o botão Teste na barra de baixo.",
+ "assinatura": "AoLfRGp+UQ0PLdOMnP75bpLZkw777JLJzXbzhyT2S8/DJtO1JB4yTMksrnNi1CbwrbpR2u8cv9hMOnVkVZYbSCDwUbldZJd+kCXznyASMkh8KMlfujqfTCjwKxei6IPw8PTe8TZ5Q4NVu4WPyfyqJbCHITbf1I92JyCkQYA/x+rTY0m+bVapZTjEa++ML03Sh5gv40HH2Fg/aPzmT7xeTmtyQNPsyvcmlaDGMt6GWmUXd9ov/2CZ+ZFHH6QRl9YjgvJjm0c1+I41KMV/TPFyv51vJZkbXcXbAlCHaLBnB9FmAPnWwVW0s8zhe/IgbBGNc1eyInIT1ilwORqVpcjR57SxrToajPpZPcV3hqGsEdpvdY3ISulsgifi0F4FAbfe6DlTsw/JYL4SPC55a2BToYdXjr7/RGtWxp/5BU5ZvqqlzSA0dy25O8LaASg7qsN0e7kAlSZm9CoCgxZf67T2AvBsRWKDvOLW465od8TcIuueHk+KsaU4YtseMxW4Mb9e"
 }
