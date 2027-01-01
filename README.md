@@ -15,7 +15,9 @@ Aplicativos prontos para baixar. Depois de instalados, eles se atualizam sozinho
 | **Doug CrossHair**<br>Mira personalizada e treino | Windows | 1.3.0 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/apps-2026-12-31-b/DougCrossHair.exe) (8 MB) |
 | **Doug IP**<br>IP externo do computador | Windows | 1.1.0 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/apps-2026-12-31-b/DougIP.exe) (8 MB) |
 | **Doug Hunter**<br>Baixa fotos e vídeos de páginas | Chrome | 1.20.0 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/apps-2026-12-31-b/Doug-Hunter-1.20.0.zip) (1 MB) |
+| **Doug Remote**<br>Acesso remoto a computadores pelo celular | Android | 1.0.10 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/remote-1.3.7/DougRemote-Celular-1.0.10.apk) (1 MB) |
+| **Doug Remote**<br>Acesso remoto e suporte | Windows | 1.3.7 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/remote-1.3.7/DougRemote-Setup-1.3.7.exe) (114 MB) |
+| **Doug Remote Controle**<br>Complemento, só para celulares que vão ser controlados | Android | 1.0.0 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/remote-1.3.7/DougRemote-Controle-1.0.0.apk) (1 MB) |
 | **Doug Play para PC**<br>Vídeos, músicas, TV e arquivos | Windows | 1.18.0 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/apps-2026-12-31-b/DougPlay-PC-1.18.0-portatil.zip) (272 MB) |
-| **Doug Remote**<br>Acesso remoto | Android e Windows | | [Celular](https://github.com/kdouglasrochab/doug-remote-celular/releases/latest) · [Windows](https://github.com/kdouglasrochab/doug-remote-atualizacoes/releases/latest) |
 
 Suporte: kdouglasgomes@gmail.com
