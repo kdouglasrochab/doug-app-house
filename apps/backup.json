@@ -1,10 +1,10 @@
 {
- "versao": "1.7",
- "vc": 10700,
- "data": "2026-12-31",
- "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/apps-2026-12-31-b/DougBackup-1.7.zip",
- "sha256": "c89f1c02ff44e50ed6520fd9a049327cfa8889db4f238e23a98b8c2ab4093d3d",
- "tamanho": 54559143,
- "novidades": "Agora o app se atualiza sozinho. Você não precisa mais baixar e reinstalar.",
- "assinatura": "Kkqj2LXqp4r0zUbBpVfzy0qFDTYEXPlwVXTrpNzMY6L8mDGAvFYrPuLqlYhAcgTt8CJ3Uw+XVqiLmzxCMTx7Dg=="
+ "versao": "1.7.1",
+ "vc": 10701,
+ "data": "2027-01-01",
+ "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/backup-1.7.1/DougBackup-1.7.1.zip",
+ "sha256": "4bd55d5cf14f827885e94ec6c6e89c3bd4931de7156f14acc83ce6054c81bf74",
+ "tamanho": 54567335,
+ "novidades": "Logo novo, igual ao dos outros aplicativos. Nada mudou nos backups.",
+ "assinatura": "qnQ7ndhWUJr2xYtrMPCuE2DirH8imDKnsun/0RkaqW2TZPnxfX52MjDvNwmRGDiNdLCysHOEsCst086CO5bEDQ=="
 }
