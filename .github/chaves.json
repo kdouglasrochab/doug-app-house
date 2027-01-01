@@ -11,10 +11,6 @@
   "tipo": "rsa",
   "chave": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwDgrRUPfvPqnV8D/Up/OfVrlZ5WrydSO6z0pVT7lovQhEnxyDXv9Bi/jBjLNWG2aVCJ5vzQAhbvaTU1cn6lY9e3oQzBasaRNDdnRN9QBiqQzr17LaVC2cH1yMKi5aBlOmXvj4DnjS8HxmHIBqbMLwHqDgUbf6Z9gHIlpBgP24Ix83jqXmgZpLRU7FfKY/gK+6dGdEr/LxCEbYy5t4/tRIHQR4LxvFrRoh76NLROfrKBYgmoVN1I9S11n9hs35qroEc0Av/hRbZLvggBWm74JKiNNo3P1fmgldGZsi4R2J5QJOi8RQvdM/PYpkqUYMcs4eutzrPKKIIlTxc2EG3CKqwIDAQAB"
  },
- "crosshair": {
-  "tipo": "ed25519",
-  "chave": "MCowBQYDK2VwAyEAPcJZnWLpIV8qnyXUg8ZE+1hckukH3TtFK4Rdhb6zewQ="
- },
  "hunter": {
   "tipo": "ed25519",
   "chave": "MCowBQYDK2VwAyEAPcJZnWLpIV8qnyXUg8ZE+1hckukH3TtFK4Rdhb6zewQ="
