@@ -1,10 +1,10 @@
 {
- "versao": "1.3.1",
- "vc": 10301,
+ "versao": "1.4.0",
+ "vc": 10400,
  "data": "2027-01-01",
- "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/crosshair-1.3.1/DougCrossHair.exe",
- "sha256": "bc5e9866c02e85735885092f76d2efc91744095f61ef24525dd4f9c1af3fd682",
- "tamanho": 8467456,
- "novidades": "Mira no centro exato da tela e logo nítido, igual ao dos outros aplicativos.",
- "assinatura": "jbJb3xnQ22VYRO/5CUPLqexzmDwE2GI2s++Sh99lLPjZ1KNvP6XiBBdKiRU+F9wZiM2tpykuztxinG+BbxQhCg=="
+ "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/crosshair-1.4.0/DougCrossHair.exe",
+ "sha256": "387d5df90b2bf296e15fddfc289ba31bab283a4f7f75bc805b5826e101a1001c",
+ "tamanho": 8472064,
+ "novidades": "Nova mira Cruz AUG: a cruz ciano com o ponto da AUG por cima.",
+ "assinatura": "Eg9y6P5Vx3EC8ZEPt48IhNIjI02RhifmrCbFlaTP9uTSOaZODTfXTbbZS8mBDFD6Elixgbg2jqTAggvTh99aCg=="
 }
