@@ -1,10 +1,10 @@
 {
- "versao": "10.19",
- "vc": 116,
+ "versao": "10.20",
+ "vc": 117,
  "data": "2027-01-01",
- "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/cam-10.19/DougCam-10.19.apk",
- "sha256": "f510d5fb3002eca01b41701c5fb16188cedbe2e33418605258b002ce612927e7",
- "tamanho": 112023396,
- "novidades": "Nova IA na internet: Ampliar 4x + acabamento e Caprichado, com força leve, média ou forte. No editor dá para escolher o efeito e comparar.",
- "assinatura": "Jkni3yZ/zrP9kFyr4ZX454Te5d4EbZONZ+0h41hJPq/TkOLIMJcOwooSGRMdShH0tZNvJaes/VAeLvTuu/k5dRyhiSiySjP+rSjBb0gbVFQOl07onSxqe4JO/Ooyq6bBk0TCIXDJYT6ZmdTuJYWFaR1QQFLgsx6nQZJE2Ya8lKt89MAZD8VqFc0EdZ/oWxHkPS9IC0AKPVUCHWuV4VDChvnR3zfQEVtI9letGGssZi9yL1cDdwXib3U4wx6fB2tWvV7Ejzy/TuhDJY0BUhAnrEal29H+Ur60lCKFJ2mleT0y+PYXSAKD/+Wgkb8s5L1+iBPAgQcEp/mVI56nOXlG1A=="
+ "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/cam-10.20/DougCam-10.20.apk",
+ "sha256": "06eda69cccc414a697eec3efc44fd52db911a44f6598fc25ae81f661f7500700",
+ "tamanho": 112035684,
+ "novidades": "Cada IA da internet agora tem os próprios efeitos e ajustes. No editor: trocar o fundo, remover e trocar objetos, mudar cores e pedir o que quiser.",
+ "assinatura": "uQ54DLJcfqWaaIWdoENpEi3HR1Zn6OGG65iixj1QoCHNoF+GlIXELwa1REoeaRdFwmbQIbDOSBKLg2d7nS0pFc8zc/H4UJR1NqWpRdUVmlfTvVpFOKEk3FZLh2TEHncWIeCHBILAbHGDsmukPTD3DaHH5FTy3t0Lp4fV6WqDC1hrwcBtGr4HPtYkY50SakUwsX9Ecvv7+2E0W9g90T4oaJgjCE86WKkGFLrNw6rMKJjBat2u8yucUkYzHMh3Ep+lvTycw2OLXfXV1giffAd3r7Al5RIIIfcYqOqaYQ6XKWCBNHFUtlTkCywCVGb0OoQ7BNVrwQ56qAZSLUui6K2jqw=="
 }

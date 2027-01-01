@@ -4,7 +4,7 @@ Aplicativos prontos para baixar. Depois de instalados, eles se atualizam sozinho
 
 | Aplicativo | Para | Versão | Baixar |
 |---|---|---|---|
-| **Doug Cam**<br>Câmera com retrato, modo PRO, vídeo e efeitos | Android | 10.19 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/cam-10.19/DougCam-10.19.apk) (107 MB) |
+| **Doug Cam**<br>Câmera com retrato, modo PRO, vídeo e efeitos | Android | 10.20 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/cam-10.20/DougCam-10.20.apk) (107 MB) |
 | **Doug Play**<br>Vídeos, músicas, TV e arquivos | Android | 2.23.0 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/play-2.23.0/DougPlay-2.23.0.apk) (21 MB) |
 | **Doug Play para outros celulares**<br>Use esta se o Play Protect bloquear a outra | Android | 2.23.0 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/play-2.23.0/DougPlay-2.23.0-outros-celulares.apk) (21 MB) |
 | **Doug Chess**<br>Xadrez contra o celular ou online | Android | 1.5 | [Baixar](https://github.com/kdouglasrochab/doug-app-house/releases/download/apps-2026-12-31/DougChess-1.5.apk) (1 MB) |
