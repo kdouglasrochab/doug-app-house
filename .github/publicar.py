@@ -105,7 +105,7 @@ def leiame(nomes):
         except Exception as e:   # sem resposta: mantém a linha que já estava na página
             print(f'::warning::zip completo do Doug Play para PC não respondeu: {e}'); t+=''.join(l+'\n' for l in velho if l.startswith('| **Doug Play para PC**'))
         else: t+=f"| **Doug Play para PC**<br>Vídeos, músicas, TV e arquivos | Windows | {m['versao']} | [Baixar]({u}) ({round(n/1048576)} MB) |\n"
-    t+='| **Doug Remote**<br>Acesso remoto | Android e Windows | | [Celular](https://github.com/kdouglasrochab/doug-remote-celular/releases/latest) · [Windows](https://github.com/kdouglasrochab/doug-remote-atualizacoes/releases/latest) |\n'
+    if not publicado('remote-pc'): t+='| **Doug Remote**<br>Acesso remoto | Android e Windows | | [Celular](https://github.com/kdouglasrochab/doug-remote-celular/releases/latest) · [Windows](https://github.com/kdouglasrochab/doug-remote-atualizacoes/releases/latest) |\n'
     (RAIZ/'README.md').write_text(t+'\nSuporte: kdouglasgomes@gmail.com\n','utf-8')
 def publicar(p,dest):
     run('gh','release','create',p['tag'],*[dest/a['nome'] for a in p['arquivos']],'--repo',REPO,'--target','main','--title',p['titulo'],'--notes',p['texto'])
