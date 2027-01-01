@@ -1,0 +1,100 @@
+{
+ "tag": "remote-celular-1.0.11",
+ "titulo": "Doug Remote celular 1.0.11 (teste)",
+ "texto": "Teste da atualização: aparece o botão Teste na barra de baixo. Sai na 1.0.12.",
+ "repo": "kdouglasrochab/doug-app-house",
+ "ramo": "fila/remote-celular-1.0.11",
+ "commit": "91f88e59d1ae1497c077cd7fa61b86bc553554f0",
+ "arquivos": [
+  {
+   "nome": "DougRemote-Celular-1.0.11.apk",
+   "tamanho": 165338,
+   "sha256": "038dc41de188212aa07c53e90f195d0a482f2e8b1accbe0640a8d5903b7906a2",
+   "partes": 1
+  }
+ ],
+ "avisos": {
+  "remote": {
+   "versao": "1.0.11",
+   "vc": 10011,
+   "data": "2027-01-01",
+   "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/remote-celular-1.0.11/DougRemote-Celular-1.0.11.apk",
+   "sha256": "038dc41de188212aa07c53e90f195d0a482f2e8b1accbe0640a8d5903b7906a2",
+   "tamanho": 165338,
+   "novidades": "Teste da atualização: aparece o botão Teste na barra de baixo.",
+   "assinatura": "AoLfRGp+UQ0PLdOMnP75bpLZkw777JLJzXbzhyT2S8/DJtO1JB4yTMksrnNi1CbwrbpR2u8cv9hMOnVkVZYbSCDwUbldZJd+kCXznyASMkh8KMlfujqfTCjwKxei6IPw8PTe8TZ5Q4NVu4WPyfyqJbCHITbf1I92JyCkQYA/x+rTY0m+bVapZTjEa++ML03Sh5gv40HH2Fg/aPzmT7xeTmtyQNPsyvcmlaDGMt6GWmUXd9ov/2CZ+ZFHH6QRl9YjgvJjm0c1+I41KMV/TPFyv51vJZkbXcXbAlCHaLBnB9FmAPnWwVW0s8zhe/IgbBGNc1eyInIT1ilwORqVpcjR57SxrToajPpZPcV3hqGsEdpvdY3ISulsgifi0F4FAbfe6DlTsw/JYL4SPC55a2BToYdXjr7/RGtWxp/5BU5ZvqqlzSA0dy25O8LaASg7qsN0e7kAlSZm9CoCgxZf67T2AvBsRWKDvOLW465od8TcIuueHk+KsaU4YtseMxW4Mb9e"
+  }
+ },
+ "nomes": {
+  "cam": [
+   "Doug Cam",
+   "Android",
+   "Câmera com retrato, modo PRO, vídeo e efeitos"
+  ],
+  "play": [
+   "Doug Play",
+   "Android",
+   "Vídeos, músicas, TV e arquivos"
+  ],
+  "play-lite": [
+   "Doug Play para outros celulares",
+   "Android",
+   "Use esta se o Play Protect bloquear a outra"
+  ],
+  "chess": [
+   "Doug Chess",
+   "Android",
+   "Xadrez contra o celular ou online"
+  ],
+  "money": [
+   "Doug Money",
+   "Android",
+   "Receitas, despesas e investimentos"
+  ],
+  "netdiag": [
+   "Doug Net Diag",
+   "Android",
+   "Diagnóstico de rede"
+  ],
+  "travel": [
+   "Doug Travel",
+   "Android",
+   "Passagens e hospedagens"
+  ],
+  "backup": [
+   "Doug Backup",
+   "Windows",
+   "Backup para nuvem e discos"
+  ],
+  "crosshair": [
+   "Doug CrossHair",
+   "Windows",
+   "Mira personalizada e treino"
+  ],
+  "ip": [
+   "Doug IP",
+   "Windows",
+   "IP externo do computador"
+  ],
+  "hunter": [
+   "Doug Hunter",
+   "Chrome",
+   "Baixa fotos e vídeos de páginas"
+  ],
+  "remote": [
+   "Doug Remote",
+   "Android",
+   "Acesso remoto a computadores pelo celular"
+  ],
+  "remote-pc": [
+   "Doug Remote",
+   "Windows",
+   "Acesso remoto e suporte"
+  ],
+  "remote-controle": [
+   "Doug Remote Controle",
+   "Android",
+   "Complemento, só para celulares que vão ser controlados"
+  ]
+ }
+}
