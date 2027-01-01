@@ -1,10 +1,10 @@
 {
- "versao": "1.0.12",
- "vc": 10012,
+ "versao": "1.0.13",
+ "vc": 10013,
  "data": "2027-01-01",
- "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/remote-celular-1.0.12/DougRemote-Celular-1.0.12.apk",
- "sha256": "b5b668658d5ca1268d40de10d5983684d999413909244957ad85b250fa8e28b9",
- "tamanho": 165338,
- "novidades": "Sai o botão Teste. Nada mais mudou.",
- "assinatura": "IFNcRwcSBmGYI36LWnE7+A138QlOIFia1YP7EoVL2XKFRBrAMnsJL3a+c/T65rf15OGHGb7TA34uuB8cu6jrCjgnI63gmhM6lNKz5MFY+lrPRXWdVuACxad9FEEGoTTsl4jaw0V/hR5aT0KmnrwF8RoWzobCwYc6K0css0R+ZbOi4QHrS5gASCPR8BJGAz4wYOryjdXHFlM86ucSFZNNLQbTjK/qrdDjDt0BUHjddDeD/GqHPeKuJ63FjlFc6V07RZB99YYoLnxsM6sTkKSIsU6kMnb/on0NYPyzprZtpcEcovDXK0wdyzJb2P5AcAH9C5ejWLCuI7i56Ri9VphWAmGB416twhak31cVAbyWIBg22gaQMdij1N4L+LoifbkE1VXgC5m9tgGZXcFHo6R2L9WXK0CEawApbBM8hAzCnWxZXr2FsUPou1ZNRMUE4T5V5W4eHueoJ4/HQ2C6/45WLk+gAOVQlwh4VQs04LLojMxiLNWNONkaKAWQnbJJgupi"
+ "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/icones-2027-01-01/DougRemote-Celular-1.0.13.apk",
+ "sha256": "527ece400ae3443cc7e0aa1e4d562a69deb7ccb5e1f9f4687a24c5bf75afde0f",
+ "tamanho": 285378,
+ "novidades": "Ícone novo, no mesmo padrão de todos os apps da Doug App House.",
+ "assinatura": "W2Wih25vx6/kbRDLTJiEGiDgOTqEHIbZmJDvqdweKapm58deuFKmShCL1fxYMqW5DhTgPc2pCfPr78kHml0jAtde+1iirIB6oW+UoEnptk9KZKN9RF0vIxS8R2qaK1At6DKTbkfadFKxgoPs397/w7LCjW6oXlq56UChHxk2YmsHPgiVlZITIQyYSsm1MtMa1gtrGMCfj3Lz77Wwd5+PjIDX8hIabNSNzT2XTS+uXJdcMEP4R2C/Eqq8fA46BdB4zB4c38M/JI2964RSLAt0OXl1hbk3GaFH9yV/TZJh45k+MULjI5D8OGE9cJJSEZ1UyHI3yHR7cVxmzMlcaumexCJrjhfIWRKlxpz19O0whU4b+HSOZaLlEORhvX+kZNL6RA1quW5cAUxxp62NLckQZA2apNNwWQNcktyHtjLIyF72p5U23sjUe8THAmtxmjk/pBQG0IYF7c5iwrwEEHtY/cpJBpw9UH48ewdFaS7n6UnQhKsh1jjQjGUoeBdB3oSW"
 }

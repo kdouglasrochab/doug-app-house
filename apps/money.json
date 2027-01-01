@@ -1,10 +1,10 @@
 {
- "versao": "1.4",
- "vc": 5,
- "data": "2026-12-31",
- "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/apps-2026-12-31/DougMoney-1.4.apk",
- "sha256": "326a80b900f5c58392ef6116a56e8788d8844fda40643918018a6dc6af782828",
- "tamanho": 267208,
- "novidades": "Agora o app se atualiza sozinho. Você não precisa mais baixar e reinstalar.",
- "assinatura": "RWc+BDQSUiXSaQZib5Lr5qCxWt3YZpr8Ezlfm2cnnXNszdyA8OsyxY4dqcrMLe2XkIKOIZn4e+YiwMoF538pNhYc7vW7F79C7fHN76jXDibCtGxRQMFUfU/d/zLWqjnD+GUmJ7ve6uq5ML/ajI/iXUUEue8zY/YXIqLiFiDjtoTM9l5Mfc+rUXB12j6yTQZI7RITwxG8E8fqSciZ0135yMTx/DJnlrOBOtN/f/+KsOFOdM/pRJL+L1AWyHeaRCjwLoizzFe44nNBYyEYJFGiv6AYlyK8AqkT1rJJOjIO8h/IskXnue2rGUx4oig5O7o6IxuTPNX7Psn2zFQQOkZb9Q=="
+ "versao": "1.5",
+ "vc": 6,
+ "data": "2027-01-01",
+ "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/icones-2027-01-01/DougMoney-1.5.apk",
+ "sha256": "970dceedb4c1e2a7f2b8b06825b9da5e9d06fd84810a56f02148eb87298ccbf3",
+ "tamanho": 366768,
+ "novidades": "Ícone novo, no mesmo padrão de todos os apps da Doug App House. O botão de procurar atualização encontra a versão nova sem esperar.",
+ "assinatura": "LY0mv9YzMwcH1nMqdr6kySqcca2L0ivw7GvCj0PDPIWg1RDIBVW8pkfpSdG86POWzW73fiOuisq0iR8QIfG5P9D/Q5fN2ulCY9VN88HRhws9KhMMavG2di1YkRpDt3TPMVXvymi1NpHl0ikVNLh3bf2dj906Ls9Jwc8UHPuoxuiLVC3XEwccmOJDTjEMG9ZSAYLX3plfeBZXVbrDd7hhOiZo1A9aGW6CKMvi2Fd469eqo/BrpccOSqsr72ey/LVcAFT0HDYzXZx+QqzKGWyOVaS9YnN0XgZLpfTbrYazxeWGSw72Wkd+RW7f0mE8Ca7bCCujeoA7SmeoIzNBTwVLqQ=="
 }

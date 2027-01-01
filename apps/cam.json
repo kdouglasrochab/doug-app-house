@@ -1,10 +1,10 @@
 {
- "versao": "10.20",
- "vc": 117,
+ "versao": "10.21",
+ "vc": 118,
  "data": "2027-01-01",
- "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/cam-10.20/DougCam-10.20.apk",
- "sha256": "06eda69cccc414a697eec3efc44fd52db911a44f6598fc25ae81f661f7500700",
- "tamanho": 112035684,
- "novidades": "Cada IA da internet agora tem os próprios efeitos e ajustes. No editor: trocar o fundo, remover e trocar objetos, mudar cores e pedir o que quiser.",
- "assinatura": "uQ54DLJcfqWaaIWdoENpEi3HR1Zn6OGG65iixj1QoCHNoF+GlIXELwa1REoeaRdFwmbQIbDOSBKLg2d7nS0pFc8zc/H4UJR1NqWpRdUVmlfTvVpFOKEk3FZLh2TEHncWIeCHBILAbHGDsmukPTD3DaHH5FTy3t0Lp4fV6WqDC1hrwcBtGr4HPtYkY50SakUwsX9Ecvv7+2E0W9g90T4oaJgjCE86WKkGFLrNw6rMKJjBat2u8yucUkYzHMh3Ep+lvTycw2OLXfXV1giffAd3r7Al5RIIIfcYqOqaYQ6XKWCBNHFUtlTkCywCVGb0OoQ7BNVrwQ56qAZSLUui6K2jqw=="
+ "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/icones-2027-01-01/DougCam-10.21.apk",
+ "sha256": "9fb31733287e2ce40b97e1a974df828265c3c1c49cfecb7c8b515c60dd20dbcd",
+ "tamanho": 111990556,
+ "novidades": "Ícone novo, no mesmo padrão de todos os apps da Doug App House.",
+ "assinatura": "HYrsKE6LAHMdhKjmthELU5ra5HRRtuy6zCSgQ/MayUci9/CdzB8nbgh6tqJxrEP2Htl3tcsYLGEZtMnkGEeMQRSE8UDD08C8/RPV/1ZGRFQXSQmO8uKp5JM7deyI8nS8AuoNHpxyjQiH4Tn4TMTzyG7/lPXOj7OQYyeVVG0hR7Qdft78SgivKyReQfGB9kfLDImWv+C3Dh4cEgTuGPNv/KSE2n4PPceNsNR/TaX/l/8Zf4A/BeG1yQQx0AWN+WiOxZbk/XHZIPxKXxQ3mp1lO1Z9hduOnubXYCcqu6vReLkq2OOxtvx6imZHpZCH7I/bxOU+z3i4rYAr2VqXlNlehA=="
 }

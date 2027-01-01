@@ -1,10 +1,10 @@
 {
- "versao": "1.4",
- "vc": 5,
- "data": "2026-12-31",
- "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/apps-2026-12-31/DougNetDiag-1.4.apk",
- "sha256": "c66cf35afbf68c7d8ce862bbe7c236ee1ba9ed855a4f9cbbd64963512540a305",
- "tamanho": 357320,
- "novidades": "Agora o app se atualiza sozinho. Você não precisa mais baixar e reinstalar.",
- "assinatura": "YztBh9y/iSOqG0m3shY8n03UdBHX0+PacUbhSBZ5fw83OIvKWV0WeERsDR6ERXGg36u7ANqYJydhtDF1I6yGeV2e/TKNeQm9Yw5/FLRLzd1hhGhvGzkLk+EefVwDSAUH4VrmXwoz0y1iAXgCSGZtkig2g/6kE+k4VTGQo32dropYYjgB8Pn9Sa5coM1F0ewSbSdNZVpQYTP13qhmtmeIN+f+xjcUj2Ip72sgdDpCFILXQAGXmmENBVHAEqh0heNv9DWJktr2PijO3B5QmjkY0rh6/EID3K+JoVrwtW75n43RO/rrPwFpf+egV3n7NB6bV6wR8O87pOg6htjmzaWRZg=="
+ "versao": "1.5",
+ "vc": 6,
+ "data": "2027-01-01",
+ "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/icones-2027-01-01/DougNetDiag-1.5.apk",
+ "sha256": "815c24c72bd984ca2a1731bff7e5b9e0d2b2557d6e5a5b89179c8a9c597bd86c",
+ "tamanho": 477360,
+ "novidades": "Ícone novo, no mesmo padrão de todos os apps da Doug App House. O botão de procurar atualização encontra a versão nova sem esperar.",
+ "assinatura": "n56jtIkQBWbgBaJqKUe6f0tV4nhi3Qo+tGhSwpCb7ym8m6Kdbiao+aMgZTaWx4shaUuHvDBTFCiqrhfUB5b2qi8QIF5SmTPsDiA8443IPWizJ150g2PtiGY/8GhMDWuDOsACrthm5JcwLH0FFqf8CqueE+A2Vj9Wtu2+wuN8hpKV6LnlAWn8t5nyM6mPG5CDBRK/fNS/kQA+A8I+TP71BgB0yb9hqj98uXh95QwH0BlIhHSK9sCrb5mSe8l7kRnOIoXunrD3t4aEWcOje7JrsvPxBhmyL5u+ThLUscvv1uPlSwKJloUj4BQTX9as46grQ7bO1pe3APpt3Suqm+U1uQ=="
 }

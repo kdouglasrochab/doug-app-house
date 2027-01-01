@@ -1,10 +1,10 @@
 {
- "versao": "2.23.0",
- "vc": 83,
+ "versao": "2.23.1",
+ "vc": 84,
  "data": "2027-01-01",
- "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/play-2.23.0/DougPlay-2.23.0-outros-celulares.apk",
- "sha256": "a198bcbfd6be9e0cac6b2f2c65f2c75d0138daaeef2bdbb924230b968b0b844d",
- "tamanho": 21887716,
- "novidades": "Piano mais fiel: a versão Completa agora é a mais cheia, a melodia ficou ligada e uma nova escuta acerta mais notas. Em músicas já convertidas, use Converter de novo para aproveitar.",
- "assinatura": "i8Dn8ZbYWyDpgC0+eQYrmksQQ2FIb5tahH4rMvdy8MdE2JFygjPJBbSUEp+OVQqIzauUXBU9AZ1GJLV9uyNIcU1DfUElABoXtloi+rBYi/AXCrt4a2GOUTIMSx21TO7rYfSZFhrrOS7INClVyjEVuBWnilhFQO30wwng3FW3I47dikEFU4NBXeSClImsZ6GMonTlxqsdr39SJbgoxBvEGzMRKIOBnii91SmYXfEEmUr84b2GzueBnB9VSleVhu57OyNue6Di8sJwuzzu9/35NP99Bt5BMKVISgDb1IGyFxtjutBK01ROzQ7KIY654gozCkAnRVwGhYb/o7ksUUZqXw=="
+ "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/icones-2027-01-01/DougPlay-2.23.1-outros-celulares.apk",
+ "sha256": "ba8dd24178a2ea0de8d1616d1301f3ee89e0056005cd19ef8cf4ac7408dd34d0",
+ "tamanho": 22032411,
+ "novidades": "Ícone novo, no mesmo padrão de todos os apps da Doug App House. O botão de procurar atualização encontra a versão nova sem esperar.",
+ "assinatura": "Gg8I/n/MehZ9mrYubU/4c1oBYmra6pk2WEbBeFqyZ0szuGc+TzUWZaUlg36j+3AF8PQjLCT/z0SwUwnIR5RQ9/+liI0jDYxDK9dQoOaK0Tzz7mT7jzDgGZPsWxJPH+6QA+6Z9kmDVhzLNBFfYDwwAXZA443enVaY/+ib075Urc939WIiFnMBqRcuxt6bTQ/E6p33cM8JtY3tPae0n3HepuOYlJhS0Lo8tjU9BdLj8maooTzqm5pGpVvBfX2EvliYsGIptmI2Lm3XXOeVYspDHFLu1WXLBgRwTpqhGl/vlu+eeXN+1swjQ/lr62iF7QeDgxsZTSY2WIoxn15tS0DKLw=="
 }
