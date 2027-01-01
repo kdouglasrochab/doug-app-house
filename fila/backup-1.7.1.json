@@ -1,7 +1,7 @@
 {
  "tag": "backup-1.7.1",
  "titulo": "Doug Backup 1.7.1",
- "texto": "Logo novo, igual ao dos outros aplicativos",
+ "texto": "Logo novo, igual ao dos outros aplicativos. Nada mudou nos backups.",
  "repo": "kdouglasrochab/doug-app-house",
  "ramo": "fila/backup-1.7.1",
  "commit": "2cf559e662c903a928dce323cbb944e3456fb5d9",
