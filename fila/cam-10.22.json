@@ -1,0 +1,85 @@
+{
+ "tag": "cam-10.22",
+ "titulo": "Doug Cam 10.22",
+ "texto": "Saiu a IA do celular, inclusive a ao vivo. As fotos agora são melhoradas só pela IA da internet que você escolher. O app ficou 38 MB menor.",
+ "repo": "kdouglasrochab/doug-app-house",
+ "ramo": "fila/cam-10.22",
+ "commit": "1d56a7c437d662a524307f3f8af8441d317a90aa",
+ "arquivos": [
+  {
+   "nome": "DougCam-10.22.apk",
+   "tamanho": 73721304,
+   "sha256": "2012136598ddc6c00f76e1e00dc57961832155077861318e570883e266b4be3a",
+   "partes": 2
+  }
+ ],
+ "avisos": {
+  "cam": {
+   "versao": "10.22",
+   "vc": 119,
+   "data": "2027-01-02",
+   "url": "https://github.com/kdouglasrochab/doug-app-house/releases/download/cam-10.22/DougCam-10.22.apk",
+   "sha256": "2012136598ddc6c00f76e1e00dc57961832155077861318e570883e266b4be3a",
+   "tamanho": 73721304,
+   "novidades": "Saiu a IA do celular, inclusive a ao vivo. As fotos agora são melhoradas só pela IA da internet que você escolher. O app ficou 38 MB menor.",
+   "assinatura": "Ueu8tLhn9NZNIdQQ7nEJb1nsH9mL0FJQkRb6r09B8wfEPeisuUP10I8HewdQhDLep2HQ1NnBwOkMPu5rArcY9d4Z/UDouI49RdCAlX41vnuYOgcYWT4lEM1J6AGEkZB+5Nhr4h1g2Pz33heRNtIyknm1r1JbnK8hTFr6pmSkpLmW1cnsXFmj2LmSgh9tjmVojCAoH5RPYnfhzMzLmh+caPbJDUxpDlzF7rIeBATDGwQNxZUBlVb7vPcrLnZ2+EyqWPkc75qKfeZd6f8Apdx/n34ww8ya0Trtq4ZCDLF0Fr+uyaLFYbtJ0+x/Fdp22MNUm73yAIhxAsZ60mWH0kxjVA=="
+  }
+ },
+ "nomes": {
+  "cam": [
+   "Doug Cam",
+   "Android",
+   "Câmera com retrato, modo PRO, vídeo e efeitos"
+  ],
+  "play": [
+   "Doug Play",
+   "Android",
+   "Vídeos, músicas, TV e arquivos"
+  ],
+  "play-lite": [
+   "Doug Play para outros celulares",
+   "Android",
+   "Use esta se o Play Protect bloquear a outra"
+  ],
+  "chess": [
+   "Doug Chess",
+   "Android",
+   "Xadrez contra o celular ou online"
+  ],
+  "money": [
+   "Doug Money",
+   "Android",
+   "Receitas, despesas e investimentos"
+  ],
+  "netdiag": [
+   "Doug Net Diag",
+   "Android",
+   "Diagnóstico de rede"
+  ],
+  "travel": [
+   "Doug Travel",
+   "Android",
+   "Passagens e hospedagens"
+  ],
+  "backup": [
+   "Doug Backup",
+   "Windows",
+   "Backup para nuvem e discos"
+  ],
+  "crosshair": [
+   "Doug CrossHair",
+   "Windows",
+   "Mira personalizada e treino"
+  ],
+  "ip": [
+   "Doug IP",
+   "Windows",
+   "IP externo do computador"
+  ],
+  "hunter": [
+   "Doug Hunter",
+   "Chrome",
+   "Baixa fotos e vídeos de páginas"
+  ]
+ }
+}
